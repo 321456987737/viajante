@@ -1,9 +1,10 @@
+import Gallery from '@/components/gallery/gallery'
 import React from 'react'
 
 const Page = () => {
   return (
     <div>
-      Galllery
+      <Gallery/>
     </div>
   )
 }
