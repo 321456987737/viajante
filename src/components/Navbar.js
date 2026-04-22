@@ -168,7 +168,7 @@ export default function Navbar() {
               variants={container}
               initial="hidden"
               animate="show"
-              className="flex flex-col items-center gap-6 mt-10 text-2xl"
+              className="flex flex-col heading items-center gap-6 mt-10 text-2xl"
             >
               {links.map((link) => (
                 <motion.div key={link.href} variants={item}>
