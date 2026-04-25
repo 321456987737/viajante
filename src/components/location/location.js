@@ -61,8 +61,8 @@ const Location = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.4 }}
             >
-              <h3 className="text-xl font-semibold text-gray-900">
-                No Plates Coffee
+              <h3 className="text-2xl heading font-semibold  text-gray-900">
+                Viajante Coffee
               </h3>
               <p className="text-gray-600 mt-2">
                 12 John St, New York, NY 10038, United States
@@ -75,7 +75,7 @@ const Location = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: 0.1 }}
             >
-              <h3 className="text-xl font-semibold  text-gray-900">
+              <h3 className="text-2xl heading font-semibold  text-gray-900">
                 Opening Hours
               </h3>
               <p className="text-gray-600 mt-2">Mon - Sun: 7:00 AM - 5:00 PM</p>
@@ -87,10 +87,10 @@ const Location = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: 0.2 }}
             >
-              <h3 className="text-xl font-semibold text-gray-900">Contact</h3>
+              <h3 className="text-2xl heading font-semibold text-gray-900">Contact</h3>
               <p className="text-gray-600 mt-2">
                 +1 929 278 2719 <br />
-                info@noplatescoffee.com
+                info@viajante.com
               </p>
             </motion.div>
             {/* <div>
@@ -125,7 +125,7 @@ const Location = () => {
             <a
               href="https://www.google.com/maps/place/No+Plates+Coffee/@40.7098478,-74.0116979,631m/data=!3m2!1e3!4b1!4m6!3m5!1s0x89c25b8f6002d947:0x33e2517527795963!8m2!3d40.7098478!4d-74.009123!16s%2Fg%2F11x6wcq9w4!5m1!1e2?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D"
               target="_blank"
-              className="inline-block text-center border py-4 px-8 rounded-2xl transition"
+              className="inline-block text-center border py-4 px-8 rounded-2xl heading hover:bg-[#F0BDD0] text-[#F0BDD0] hover:text-white transition"
             >
               Open in Google Maps
             </a>
@@ -134,7 +134,7 @@ const Location = () => {
       </div>
          
     </motion.div>
-     <section className="w-full py-24 px-6 bg-[#fafafa] flex justify-center rounded-t-[120px]">
+     <section className="w-full py-24 px-6 bg-[#F0BDD0] flex justify-center rounded-t-[120px]">
       <div className="max-w-4xl w-full">
 
         {/* Heading */}
@@ -162,7 +162,7 @@ const Location = () => {
         </div>
 
         {/* Card */}
-        <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-10 space-y-8">
+        <div className=" rounded-3xl bg-[#f4cad9] border-[#dcb0c0] shadow-sm  p-10 space-y-8">
 
           {/* Weekdays */}
           <div className="flex justify-between items-center border-b pb-4">
@@ -170,7 +170,7 @@ const Location = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4 }}>
-              <h3 className="text-lg font-semibold text-black">
+              <h3 className="text-lg  text-black">
                 Monday – Friday
               </h3>
               <p className="text-sm text-gray-500">
@@ -191,7 +191,7 @@ const Location = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4 }}>
-              <h3 className="text-lg font-semibold text-black">
+              <h3 className="text-lg  text-black">
                 Saturday – Sunday
               </h3>
               <p className="text-sm text-gray-500">

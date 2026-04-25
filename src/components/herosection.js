@@ -18,6 +18,7 @@ const HeroSection = ({ title, description, image, video }) => {
           <Image
             src={image}
             alt="hero background"
+            loading="eager"
             width={2000}
             height={1200}
             priority

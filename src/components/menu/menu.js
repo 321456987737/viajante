@@ -118,7 +118,7 @@ export default function Menu() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.4, delay: 0.15 }}
-        className="px-8 py-4 border border-[#F0BDD0] text-[#F0BDD0] rounded-sm cursor-pointer transition heading" >
+        className="px-8 py-4 border heading hover:bg-[#F0BDD0] text-[#F0BDD0] hover:text-white rounded-sm cursor-pointer transition heading" >
           Order Now
         </motion.button>
       </motion.div>

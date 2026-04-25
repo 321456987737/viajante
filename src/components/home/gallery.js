@@ -14,7 +14,7 @@ const images = [
 
 const Gallery = () => {
   return (
-    <section className="w-full py-20 bg-[#F0BDD0]">
+    <section className="w-full py-20 ">
       {/* Header */}
       <div className="text-center mb-12">
         <p className="text-sm tracking-[0.3em] text-[#3A6EA5] uppercase">
