@@ -153,7 +153,7 @@ ${message}
           {/* Button */}
           <button
             disabled={loading}
-           className="  py-3 rounded-md md:col-span-2 border text-xl  heading hover:bg-[#F0BDD0] text-[#F0BDD0] cursor-pointer  hover:text-white transition duration-300"
+           className="  py-3 rounded-md md:col-span-2 border text-xl  heading hover:bg-[#F0BDD0] text-[#F0BDD0] hover:text-white cursor-pointer   transition duration-300"
           >
             {loading ? "Redirecting..." : "Send Message"}
           </button>

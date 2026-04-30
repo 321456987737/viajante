@@ -10,7 +10,7 @@ const Location = () => {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.6 }}
-      className="w-full bg-white pt-64 pb-8 px-6 flex justify-center overflow-hidden " 
+      className="w-full bg-white pt-8 pb-8 px-6 flex justify-center overflow-hidden " 
     >
       <div className="max-w-6xl w-full space-y-14">
         {/* Heading */}
